@@ -9,7 +9,9 @@ memory and not stored.
 - MCP: `https://imgfactory.dartmate.workers.dev/mcp` (streamable HTTP, `X-WALLET: <0x address>` header)
 - Catalog: `https://imgfactory.dartmate.workers.dev/v1/ops` · Agent docs: `/llms.txt`
 - Free trial: `GET /v1/credits/trial?wallet=<0x address>` → 0.35 USDC, once per wallet
-- Listing: https://koskamo.com/explore/imgfactory
+- Official MCP registry: `io.github.NeU-dev/imgfactory`
+- Listings: https://koskamo.com/explore/imgfactory · https://github.com/NeU-dev/imgfactory-mcp
+- Tested with Pillow only (no model weights); `selftest.py` has 262 assertions.
 
 ## MCP tools
 
