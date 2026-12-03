@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.wallet/
+*.db
+*.db-shm
+*.db-wal
+*.log
+.env
+node_modules/
