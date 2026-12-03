@@ -10,6 +10,7 @@ memory and not stored.
 - Catalog: `https://imgfactory.dartmate.workers.dev/v1/ops` · Agent docs: `/llms.txt`
 - Free trial: `GET /v1/credits/trial?wallet=<0x address>` → 0.35 USDC, once per wallet
 - Official MCP registry: `io.github.NeU-dev/imgfactory`
+- Listed on Glama: [![imgfactory MCP server](https://glama.ai/mcp/servers/io.github.NeU-dev/imgfactory/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.NeU-dev/imgfactory) (directories: Glama, Arcade/Smithery gateway, official MCP registry, x402 Bazaar)
 - Listings: https://koskamo.com/explore/imgfactory · https://github.com/NeU-dev/imgfactory-mcp
 - Tested with Pillow only (no model weights); `selftest.py` has 262 assertions.
 
