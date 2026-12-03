@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-  "name": "io.github.OWNER/imgfactory",
+  "name": "io.github.Neu-dev/imgfactory",
   "description": "Deterministic image ops over MCP: thumbnails, WebP/JPG, EXIF strip, pHash, QR, NSFW mosaic, OGP. Paid per call in USDC on Base via x402; 0.35 USDC free trial per wallet.",
   "version": "1.0.0",
   "websiteUrl": "https://imgfactory.dartmate.workers.dev/llms.txt",
